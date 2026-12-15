@@ -18,19 +18,18 @@ export function CatalogPage() {
   const { state, reload } = useResource(query, load)
 
   return <>
-    <section className="catalog-intro" aria-labelledby="catalog-title">
+    <section className="catalog-intro" aria-labelledby="catalog-title" data-filtered={query ? 'true' : undefined}>
       <div className="catalog-hero">
-        <div className="hero-copy">
-          <h1 id="catalog-title">Catálogo<br /> bibliográfico</h1>
+        <div className="shell hero-copy">
+          <h1 id="catalog-title">Catálogo <span>bibliográfico</span></h1>
           <p>Busca obras y consulta la disponibilidad de sus ejemplares.</p>
         </div>
-        <div aria-hidden="true" className="hero-photo" />
       </div>
-      <div className="catalog-search-inset">
+      <div className="shell catalog-search-area">
         <CatalogSearch query={query} onSearch={value => setParams(value)} />
       </div>
     </section>
-    <section className="catalog-results" aria-labelledby="results-title">
+    <section className="shell catalog-results" aria-labelledby="results-title">
       <div className="section-heading">
         <h2 id="results-title">{query ? 'Resultados de búsqueda' : 'Obras del catálogo'}</h2>
         <p role="status" aria-atomic="true">{state.status === 'success' &&
