@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Rediseño de catálogo, ficha, acceso y reservas de SISBIBLIO. Objetivo de catálogo de 1536 × 1024 px.",
+  "platform": "web",
+  "comparison": "target",
+  "target": {
+    "path": "catalogo-objetivo.png",
+    "sha256": "95fee5eba72af06eed5933f8a327dc5107ccad7afedca93611880b4881288071",
+    "kind": "image"
+  },
+  "sources": [
+    {
+      "path": "../web/src/App.tsx",
+      "sha256": "30bf9ad0f807e32096dcfc5f618bf8388ca50dbcf3425e46a78d98509b7eddfc"
+    },
+    {
+      "path": "../web/src/assets/sala-biblioteca.jpg",
+      "sha256": "6c57c994bcdeea885e67830919279aaee13632a6c3524ecc427ec89d75939f2e"
+    },
+    {
+      "path": "../web/src/components/atoms/status-badge.tsx",
+      "sha256": "92e6e6c321e9fd4c73f347a083d1b3e1c3093bed43bd856434fec6aebbddfff5"
+    },
+    {
+      "path": "../web/src/components/molecules/query-feedback.tsx",
+      "sha256": "793cda23cdf9d7994365d8d3aa38f76cc92a2678cda5462da05121efd5203df3"
+    },
+    {
+      "path": "../web/src/components/molecules/work-card.tsx",
+      "sha256": "c4a73de897e16c3eefd7d70b08cfed2a04eddc393f6726096679c810d5fbf25a"
+    },
+    {
+      "path": "../web/src/components/organisms/catalog-search.tsx",
+      "sha256": "d55a9ac143e8e15edd52c34af2e4e0f6e8bb9581f6e5593d40aba5b372af0920"
+    },
+    {
+      "path": "../web/src/components/organisms/login-form.tsx",
+      "sha256": "9dbd80f33a13c415ff598e3006374055427e465bbeaa932f3fa5c45d84f6b8d3"
+    },
+    {
+      "path": "../web/src/components/organisms/navigation.tsx",
+      "sha256": "3b8a22b5b7199a2307b03bc45e25d61f3d40a92092b2e66900b7c073ed700e28"
+    },
+    {
+      "path": "../web/src/components/organisms/reservation-list.tsx",
+      "sha256": "b9c455a760e7cccfb19ee9f270f6e6201b6925712d1336ad9b05203d09c57038"
+    },
+    {
+      "path": "../web/src/components/templates/access-layout.tsx",
+      "sha256": "619938582ed8093a00065804c7cf4bd69cf828bd43e9795a8e18c0d6a25a562e"
+    },
+    {
+      "path": "../web/src/components/templates/portal-layout.tsx",
+      "sha256": "21fef8a362bf2e7c571a82e440424d1313c5baba711c459308e29d20c8e43625"
+    },
+    {
+      "path": "../web/src/components/ui/alert.tsx",
+      "sha256": "9b03e3c7e1089515799f14b75426d034807df1547093cdb3ca27c4135bf31e1d"
+    },
+    {
+      "path": "../web/src/components/ui/badge.tsx",
+      "sha256": "cf7f8d24668ff1fdf363b5a72a4c26615cdf219f1841bc68268710d01d97f5e9"
+    },
+    {
+      "path": "../web/src/components/ui/button.tsx",
+      "sha256": "5fde400d44513612b37f104c80b17eb15e35b014ab098694a428d207c2d81a63"
+    },
+    {
+      "path": "../web/src/components/ui/card.tsx",
+      "sha256": "bdc7c0184012079d816fef9da5c210d3aa12f24f99240c2479dd879181030232"
+    },
+    {
+      "path": "../web/src/components/ui/input.tsx",
+      "sha256": "3ef571380f3695b79cfe875a2a21f20e65c9e64ade16cce68b7ba342a756c530"
+    },
+    {
+      "path": "../web/src/components/ui/label.tsx",
+      "sha256": "4715cb6533f8f4a5d6e7d59bf1590b25af41583dce98edd2190baf804f3378e5"
+    },
+    {
+      "path": "../web/src/components/ui/skeleton.tsx",
+      "sha256": "644f759cb07c01c36a887c31b73f684fcb4bae2e1454c5d2906fbbe388dc7918"
+    },
+    {
+      "path": "../web/src/features/catalogo/api.ts",
+      "sha256": "0723b7abf36d255cb4ccef47a443156eb74cc42a30d1616b979a4d454400b2d6"
+    },
+    {
+      "path": "../web/src/features/reservas/api.ts",
+      "sha256": "5cb2073f1852084f6df21b53e19befce595e1f9acbacb60ca6eabfb54f3d446b"
+    },
+    {
+      "path": "../web/src/features/sesion/routes.ts",
+      "sha256": "f9b22a35a1eeeb9846eccc7b49c0bfebc4253a31a6fae39eba48815773d41ac3"
+    },
+    {
+      "path": "../web/src/features/sesion/session.tsx",
+      "sha256": "24c08d4c805a0b2480fdeb43a7d8f859707f27c5cafac9cf137a8572b0bc07d3"
+    },
+    {
+      "path": "../web/src/index.css",
+      "sha256": "316f389a61be2a74bb47f7a0ed7d0a48c0e4d5b4d7ba098ed86642b319f19f2d"
+    },
+    {
+      "path": "../web/src/lib/api/client.ts",
+      "sha256": "0afdb630a998264cf846ad40eb7f7e428c3784d8c19a0f1316ec1151cdd9a96e"
+    },
+    {
+      "path": "../web/src/lib/api/use-resource.ts",
+      "sha256": "248bd636f51f0ecb6aac79391287d4362878500da5cf1903499b2c0e2ad55b69"
+    },
+    {
+      "path": "../web/src/lib/utils.ts",
+      "sha256": "e46429536f43f5910f5b2b0c50bb2769b510a4558bb4b5d20a3b0a9091dbf7c3"
+    },
+    {
+      "path": "../web/src/main.tsx",
+      "sha256": "750e3ca32cf769f147f7a92be161567b7e0c5fb1b3a42b40b1acd517fc3bb2d7"
+    },
+    {
+      "path": "../web/src/pages/catalog-page.tsx",
+      "sha256": "62efa06e39def932ca0bb5f05d895f8fad3397f7e8e99ace7333930cbc343b2c"
+    },
+    {
+      "path": "../web/src/pages/login-page.tsx",
+      "sha256": "3555da76e932ba6b9a1eb9b4d8d7016f043d5e7bfc40ffa54a2c13f0f16c8510"
+    },
+    {
+      "path": "../web/src/pages/reservations-page.tsx",
+      "sha256": "b20e2b1442dac0c92ca1355935cd62ea1702f6eff1206d69fae1d27a8ca5166f"
+    },
+    {
+      "path": "../web/src/pages/work-page.tsx",
+      "sha256": "0eafe107f0a41f2bd6558b2d50babf7187e10e71debb0bdd79a632e0aca86bcd"
+    },
+    {
+      "path": "../web/index.html",
+      "sha256": "faab5ffcd72ead1266739f00e79443bf84d1e41832f7e6927101a2eaa8a480c4"
+    },
+    {
+      "path": "../web/package-lock.json",
+      "sha256": "45275976422efe6bccf31bb0f3b7f9fe29894aeb1d5a65a6c44913011546523d"
+    },
+    {
+      "path": "../web/vite.config.ts",
+      "sha256": "a49721ed4bfb7e2f5056397cf8fc4142b6f8532e8041d93d3f80fe7448436aee"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "catalogo-escritorio",
+      "kind": "visual"
+    },
+    {
+      "id": "catalogo-tableta",
+      "kind": "visual"
+    },
+    {
+      "id": "catalogo-movil-filtros",
+      "kind": "interaction"
+    },
+    {
+      "id": "catalogo-movil-vacio",
+      "kind": "visual"
+    },
+    {
+      "id": "catalogo-movil-error",
+      "kind": "interaction"
+    },
+    {
+      "id": "catalogo-movil-carga",
+      "kind": "visual"
+    },
+    {
+      "id": "ficha-movil",
+      "kind": "visual"
+    },
+    {
+      "id": "ficha-escritorio",
+      "kind": "visual"
+    },
+    {
+      "id": "acceso-escritorio",
+      "kind": "visual"
+    },
+    {
+      "id": "acceso-movil-error",
+      "kind": "interaction"
+    },
+    {
+      "id": "reservas-escritorio",
+      "kind": "interaction"
+    },
+    {
+      "id": "reservas-movil-dialogo",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "catalogo-escritorio",
+      "status": "pass",
+      "state": "Cuatro obras cargadas desde la API",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 1536,
+        "height": 1024
+      },
+      "observed": "Comparado con el objetivo a sus mismas dimensiones. La cabecera, la división de la foto, el buscador superpuesto y las filas ocupan las regiones correspondientes. La foto y la tipografía se renderizan como recursos independientes.",
+      "artifacts": [
+        {
+          "path": "catalogo-escritorio.png",
+          "sha256": "75b7543b5a9b3b9fdf8113f94507e5434e66d7076fb848627bfb6f30cfe78721",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "catalogo-tableta",
+      "status": "pass",
+      "state": "Catálogo sin filtros",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 768,
+        "height": 900
+      },
+      "observed": "Se mantienen la fotografía y las columnas. Los títulos largos y la etiqueta de disponibilidad pueden ocupar dos líneas sin desbordar.",
+      "artifacts": [
+        {
+          "path": "catalogo-tableta.png",
+          "sha256": "1a6bb0ef8390b6b90babf157383e89657162582816fd7ae43a06d8e5b895c133",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "catalogo-movil-filtros",
+      "status": "pass",
+      "state": "Filtros expandidos",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "Los cuatro campos son visibles en dos columnas. El foco permaneció en el control de búsqueda al aplicar el filtro.",
+      "artifacts": [
+        {
+          "path": "catalogo-movil-filtros.png",
+          "sha256": "43fa1fd0be5152663f8c131a15d56abe545fc9ffe3ced3e628a95d96741c559b",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Abrir Filtros con el catálogo cargado",
+        "Escribir Larson en Autor y pulsar Buscar",
+        "Comprobar un único resultado y el parámetro author",
+        "Abrir Cálculo y volver al catálogo conservando el filtro"
+      ]
+    },
+    {
+      "id": "catalogo-movil-vacio",
+      "status": "pass",
+      "state": "Búsqueda con cero coincidencias",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "La consulta sigue visible y Limpiar búsqueda está disponible antes del mensaje de cero resultados.",
+      "artifacts": [
+        {
+          "path": "catalogo-movil-vacio.png",
+          "sha256": "ebf5e1d31c55440c110ac4173f65754d02ad3bb844d85de1ae978b78ea172fe2",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "catalogo-movil-error",
+      "status": "pass",
+      "state": "Consulta sin conexión simulada",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "El error y el botón Reintentar son visibles. El término Halliday se conserva.",
+      "artifacts": [
+        {
+          "path": "catalogo-movil-error.png",
+          "sha256": "e4d134286208377178a2b6271607f0144f1e1bd1c91b9fcbd484e3f176b95a38",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Simular un fallo de red de GET /api/works",
+        "Buscar Halliday",
+        "Restablecer la conexión y pulsar Reintentar",
+        "Comprobar que aparece Física universitaria"
+      ]
+    },
+    {
+      "id": "catalogo-movil-carga",
+      "status": "pass",
+      "state": "Consulta en curso durante el reintento",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "El estado de carga mantiene el buscador y las divisiones horizontales de las filas.",
+      "artifacts": [
+        {
+          "path": "catalogo-movil-carga.png",
+          "sha256": "4b838944b15fb94b31152da0202aefa73c29da3b065bfa23d7af9bf3c6df95c5",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ficha-movil",
+      "status": "pass",
+      "state": "Obra prestada con acceso para reservar",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "Los datos se apilan sin desplazamiento horizontal. Se muestran la acción de acceso y la tabla de ejemplares.",
+      "artifacts": [
+        {
+          "path": "ficha-movil.png",
+          "sha256": "4b640012bec611ab7118c5a73de34fef05987a817f01931ed2c4447c371b6413",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "ficha-escritorio",
+      "status": "pass",
+      "state": "Obra prestada con sesión iniciada",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 1536,
+        "height": 1024
+      },
+      "observed": "La acción de reservar aparece junto a la disponibilidad y los estados de los ejemplares permanecen visibles.",
+      "artifacts": [
+        {
+          "path": "ficha-escritorio.png",
+          "sha256": "797e9523dd6a2f5110e6e22bd5bf06057abc3a2fd8fcaf2b0d7a737c9aa8c4c6",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "acceso-escritorio",
+      "status": "pass",
+      "state": "Formulario sin errores",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 1536,
+        "height": 1024
+      },
+      "observed": "Fotografía y formulario ocupan zonas separadas. Correo, contraseña y acción principal se leen en el orden de uso.",
+      "artifacts": [
+        {
+          "path": "acceso-escritorio.png",
+          "sha256": "69465613a5e20d886937991a09f858c08a5b7975dbf840948f869f5175216ef5",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "acceso-movil-error",
+      "status": "pass",
+      "state": "Campos vacíos en el primer envío",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "Los mensajes se mantienen junto a sus campos. El correo recibe foco y aria-invalid se retira al corregirlo.",
+      "artifacts": [
+        {
+          "path": "acceso-movil-error.png",
+          "sha256": "8bd17cfdac25c0f148cad41f18822e2fa96f077d44d0fbd6adf4f9d86a65c7a2",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Enviar vacío",
+        "Verificar mensaje, foco y aria-invalid",
+        "Completar correo y contraseña",
+        "Ingresar y confirmar el regreso a la ficha solicitada"
+      ]
+    },
+    {
+      "id": "reservas-escritorio",
+      "status": "pass",
+      "state": "Una reserva en cola y otra lista para recoger",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 1536,
+        "height": 1024
+      },
+      "observed": "Estado, fecha de recogida y acción son visibles junto a su obra.",
+      "artifacts": [
+        {
+          "path": "reservas-escritorio.png",
+          "sha256": "ff73a489c312ba5200a451cf7007a2e43d2b90a71e7e849567adfaf878665eaf",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Reservar Cálculo con FastAPI y SQLite de prueba",
+        "Abrir Mis reservas y comprobar ambos estados"
+      ]
+    },
+    {
+      "id": "reservas-movil-dialogo",
+      "status": "pass",
+      "state": "Confirmación de cancelación abierta",
+      "environment": {
+        "kind": "browser",
+        "name": "Chrome Headless, build de Vite Preview",
+        "width": 360,
+        "height": 800
+      },
+      "observed": "El diálogo deja ambas acciones visibles. Escape restaura el foco y confirmar actualiza el estado a Cancelada.",
+      "artifacts": [
+        {
+          "path": "reservas-movil-dialogo.png",
+          "sha256": "910b25e40b0a7fd5cbfe9ad0202328a39cd33a097f699a95d967edf01f5ef4b5",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Abrir Cancelar reserva",
+        "Cerrar con Escape y comprobar el foco",
+        "Volver a abrir y confirmar la cancelación",
+        "Comprobar el estado Cancelada",
+        "Cerrar sesión y comprobar el regreso al catálogo"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "coverageLimits": [
+    "Chrome en Windows con tamaños emulados. Sin comprobación en dispositivos físicos u otros motores."
+  ]
+}

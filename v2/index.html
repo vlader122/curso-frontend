@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title>Equipo · Tablero de tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Inicio">
+        <span class="brand-mark">t</span><span class="brand-name">Mi lista<span>Tareas</span></span>
+      </a>
+      <div class="workspace-label">ESPACIO DE TRABAJO</div>
+      <button class="workspace-switch"><span class="workspace-icon">N</span><span class="workspace-copy"><b>Nébula Studio</b><small>Plan de equipo</small></span><span class="chevron">⌄</span></button>
+      <div class="nav-label">GENERAL</div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-item active"><span class="nav-icon">▦</span> Tablero <span class="nav-count" id="navCount">0</span></button>
+        <button class="nav-item" id="myTasksNav"><span class="nav-icon">◉</span> Mis tareas</button>
+        <button class="nav-item" id="teamNav"><span class="nav-icon">♧</span> Equipo</button>
+      </nav>
+      <div class="nav-label projects-label">PROYECTOS <button class="plus-small" aria-label="Añadir proyecto">+</button></div>
+      <div class="project-item"><span class="project-dot dot-violet"></span> Rediseño web <span class="project-more">···</span></div>
+      <div class="project-item"><span class="project-dot dot-orange"></span> App móvil <span class="project-more">···</span></div>
+      <div class="project-item"><span class="project-dot dot-blue"></span> Campaña Q4 <span class="project-more">···</span></div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="upgrade-icon">✦</div><b>Haz más con Teamflow</b><p>Organiza el trabajo de todo tu equipo en un solo lugar.</p><button>Conocer más <span>→</span></button></div>
+        <button class="profile"><span class="avatar avatar-r">R</span><span class="profile-copy"><b>R. Rivera</b><small>Administradora</small></span><span class="profile-menu">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Espacio de trabajo</span><span class="crumb-slash">/</span><b>Tablero</b></div>
+        <div class="topbar-actions"><button class="icon-button" aria-label="Ayuda">?</button><button class="icon-button bell" aria-label="Notificaciones">♧<i></i></button><span class="top-divider"></span><button class="top-avatar" aria-label="Perfil de R">R</button></div>
+      </header>
+      <section class="content-wrap">
+        <div class="page-heading">
+          <div><div class="eyebrow"><span class="live-dot"></span> ESPACIO DEL EQUIPO</div><h1 id="pageTitle">Tablero del equipo</h1><p class="page-subtitle" id="pageSubtitle">Organiza el trabajo y mantén a todos en sintonía.</p></div>
+          <button class="primary-button" id="newTaskBtn"><span>+</span> Nueva tarea</button>
+        </div>
+
+        <div class="view-row">
+          <div class="view-tabs"><button class="view-tab selected" data-view="board"><span>▦</span> Tablero</button><button class="view-tab" data-view="list"><span>☷</span> Lista</button></div>
+          <div class="role-switch" aria-label="Cambiar tipo de usuario"><span class="role-label">Ver como</span><button class="role-button active" data-role="pm">PM</button><button class="role-button" data-role="member">Miembro</button></div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Buscar tareas..." aria-label="Buscar tareas"><kbd>⌘ K</kbd></label>
+          <div class="toolbar-actions">
+            <label class="select-wrap"><span class="filter-icon">☷</span><select id="priorityFilter" aria-label="Filtrar por prioridad"><option value="all">Prioridad</option><option value="alta">Alta prioridad</option><option value="media">Media prioridad</option><option value="baja">Baja prioridad</option></select><span class="select-caret">⌄</span></label>
+            <label class="select-wrap"><select id="sortSelect" aria-label="Ordenar tareas"><option value="priority">Ordenar: Prioridad</option><option value="due">Ordenar: Fecha límite</option><option value="title">Ordenar: Nombre</option></select><span class="select-caret">⌄</span></label>
+            <button class="filter-button" id="filterStatusBtn"><span>☷</span> Estado <span class="filter-caret">⌄</span></button>
+            <button class="avatar-stack-button" id="assigneeFilter" title="Filtrar por responsable"><span class="avatar avatar-r">R</span><span class="avatar avatar-m">M</span><span class="avatar avatar-c">C</span><span class="avatar avatar-plus">+</span></button>
+          </div>
+        </div>
+
+        <div class="status-filter-row" id="statusFilters" hidden><span>Estado:</span><button class="status-chip active" data-status="all">Todos</button><button class="status-chip" data-status="pendiente">Pendientes</button><button class="status-chip" data-status="progreso">En progreso</button><button class="status-chip" data-status="completada">Completadas</button></div>
+
+        <div class="summary-row" id="summaryRow"></div>
+        <section id="boardView" class="board-grid" aria-label="Tablero de tareas"></section>
+        <section id="listView" class="list-view" hidden aria-label="Lista de tareas"></section>
+        <footer class="board-footer"><span><span class="footer-lock">♧</span> Solo las personas del equipo pueden ver este tablero</span><span>Actualizado hace un momento <span class="sync-dot"></span></span></footer>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="taskDialog" class="task-dialog">
+    <form id="taskForm" method="dialog">
+      <div class="dialog-heading"><div><span class="eyebrow">NUEVA TAREA</span><h2>Crear una tarea</h2></div><button type="button" class="dialog-close" id="closeDialog" aria-label="Cerrar">×</button></div>
+      <label class="form-label">Nombre de la tarea<input name="title" required maxlength="90" placeholder="¿Qué hay que hacer?"></label>
+      <label class="form-label">Descripción<textarea name="description" rows="3" placeholder="Añade algunos detalles..."></textarea></label>
+      <div class="form-grid"><label class="form-label">Responsable<select name="assignee"><option value="R">R. Rivera</option><option value="M">Mateo</option><option value="C">Camila</option><option value="A">Andrés</option></select></label><label class="form-label">Estado<select name="status"><option value="pendiente">Pendiente</option><option value="progreso">En progreso</option><option value="completada">Completada</option></select></label></div>
+      <div class="form-grid"><label class="form-label">Prioridad<select name="priority"><option value="alta">Alta</option><option value="media" selected>Media</option><option value="baja">Baja</option></select></label><label class="form-label">Fecha límite<input name="due" type="date"></label></div>
+      <div class="dialog-actions"><button type="button" class="secondary-button" id="cancelDialog">Cancelar</button><button type="submit" class="primary-button">Crear tarea</button></div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
